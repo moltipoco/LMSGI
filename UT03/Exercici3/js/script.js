@@ -11,7 +11,7 @@ const throwError= (errorText, spanError) => {
     spanError.style.display = "inline-block";
     throw errorText;
 }
-const validateNameInput = (e) => {
+const validateNameInput = () => {
     const spanError = document.querySelector('#nomUsuari ~ .error');
     text = document.getElementById("nomUsuari").value;
     if (text === null || text.trim().length === 0) {
@@ -29,7 +29,7 @@ const validateNameInput = (e) => {
     }
     spanError.style.display = 'none';
 }
-const validateEmailInput = (e) => {
+const validateEmailInput = () => {
     const spanError = document.querySelector('#emailUsuari ~ .error');
     text = document.getElementById("emailUsuari").value;
     if ((text == null) || (text.trim().length === 0)) {
@@ -43,7 +43,7 @@ const validateEmailInput = (e) => {
     if (atposition === -1) {
         throwError("Email debecontener al menos una @",spanError);
     } else {
-        if (text.indexOf(".",atposition) == -1) {
+        if (text.indexOf(".",atposition) === -1) {
             throwError("Email debecontener al menos un .",spanError);
         }
     }
@@ -94,7 +94,7 @@ const validatePostalCodeInput = (e) => {
 const validateLanguageInput = (e) => {
     const spanError = document.querySelector('#idioma ~ .error');
     text = document.getElementById("idioma").value;
-    if (text.length == 0) {
+    if (text.length === 0) {
         throwError("Debe seleccionar un idioma válido",spanError);
     }
 

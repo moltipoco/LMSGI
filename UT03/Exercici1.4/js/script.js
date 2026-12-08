@@ -1,6 +1,6 @@
 const onExecute = () => {
   sencer = prompt('Introduce número de mes(1-12):','');
-  if ((sencer === null) || (sencer.trim().length == 0)) {
+  if ((sencer === null) || (sencer.trim().length === 0)) {
     alert("Mes no vàlid");
     return;
   }
