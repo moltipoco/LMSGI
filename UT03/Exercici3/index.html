@@ -1,0 +1,78 @@
+<!doctype html>
+<html lang="ca">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Pràctica JavaScript</title>
+    <link rel="stylesheet" href="css/styles.css" />
+</head>
+<body>
+<header>
+    <h1 id="titol-principal">Benvingut/da</h1>
+    <h2 id="subtitol">Exercici </h2>
+</header>
+<main>
+    <!-- Secció llista -->
+    <section id="ex-llista">
+        <h3>Llista dinàmica</h3>
+        <ul id="llista-dom">
+            <li>Element inicial 1</li>
+            <li>Element inicial 2</li>
+        </ul>
+        <div class="accions"></div>
+    </section>
+    <!-- Secció taula -->
+    <section id="ex-taula">
+        <h3>Taula dinàmica</h3>
+        <table id="taula-dades">
+            <thead>
+            <tr><th>Descripció</th><th>Valor</th><th>Data</th></tr>
+            </thead>
+            <tbody>
+            <tr><td>Inicial</td><td>7</td><td>01/01/2025</td></tr>
+            </tbody>
+        </table>
+        <div class="accions"></div>
+    </section>
+    <!-- Secció mode nit -->
+    <section id="ex-mode">
+        <h3>Mode nit</h3>
+        <div class="accions"></div>
+    </section>
+    <section id="form">
+        <form id="form-registre" novalidate>
+            <input type="text"
+                   id="nomUsuari"
+                   placeholder="Nom d'usuari*" /><br/>
+            <span class="error"></span><br/>
+            <input type="email" id="emailUsuari" placeholder="Correu electrònic*" /><br/>
+            <span class="error"></span><br/>
+            <input type="password" id="pw1"
+                   placeholder="Contrasenya*" /><br/>
+            <span class="error"></span><br/>
+            <input type="password" id="pw2"
+                   placeholder="Repeteix contrasenya*" /><br/>
+            <span class="error"></span><br/>
+            <input type="text"
+                   id="codiPostal" placeholder="Codi Postal*" /><br/>
+            <span class="error"></span><br/>
+            <select id="idioma">
+                <option value="">-- Selecciona idioma* --</option>
+                <option>Català</option>
+                <option>Castellà</option>
+                <option>Anglès</option>
+                <option>Francès</option>
+            </select><br/>
+            <span class="error" style="color:red;display: none;"></span><br/>
+            <button type="submit" id="btn-registre">Registrar</button>
+        </form>
+        <div id="resultat"></div>
+    </section>
+</main>
+<footer>
+    <p>&copy; 2026 Salvador Fernández</p>
+</footer>
+<!-- Vincula aquí l'script extern -->
+<script src="js/script.js"></script>
+</body>
+</html>
